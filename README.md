@@ -1,5 +1,7 @@
 # 🎁 Amigo Secreto: Sorteador de Amigos
 
+[Acessar demonstração Online](https://kauanterrao.github.io/Desafio-JavaScript---Sorteio-do-Amigo-Secreto/)
+
 ---
 
 ## Este projeto utiliza uma página HTML para sua execução. Ele coleta os nomes das pessoas que serão sorteadas, verifica se há pelo menos 4 participantes para realizar o sorteio e permite incluir múltiplas pessoas, bem como limpar completamente a lista de nomes.
@@ -70,7 +72,7 @@
 *Alerta ao tentar adicionar um nome já existente.*
 
 ![Validação: Quantidade insuficiente de amigos](assets/prints/amigo-secreto--validacao-da-quantidade-de-nomes.png)  
-*Alerta ao tentar sortear com menos de 4 participantes.*
+*Alerta ao tentar sortear com menos de 3 participantes.*
 
 ---
 
